@@ -2,7 +2,7 @@
 
 # Prince Movaliya
 
-### Full Stack Developer · MERN Stack
+### Full Stack Developer · MERN Stack Developer
 
 **Full Stack Developer at Axoryte Infosoft** · Surat, Gujarat, India
 
@@ -45,15 +45,15 @@ BCA graduate and Full Stack Developer building modern, scalable web applications
 
 **Frontend**
 
-<img src="https://skillicons.dev/icons?i=react,js,ts,html,css,tailwind,redux" alt="Frontend skills" />
+<img src="https://skillicons.dev/icons?i=react,js,ts,html,css,tailwind,redux,vue,nextjs,nuxtjs" alt="Frontend skills" />
 
 **Backend & Database**
 
-<img src="https://skillicons.dev/icons?i=nodejs,express,mongodb,mysql" alt="Backend skills" />
+<img src="https://skillicons.dev/icons?i=nodejs,express,mongodb,mysql,postgres,redis,prisma" alt="Backend and database skills" />
 
-**Tools**
+**Tools & Platforms**
 
-<img src="https://skillicons.dev/icons?i=git,github,vscode,postman,vercel" alt="Tools" />
+<img src="https://skillicons.dev/icons?i=git,github,vscode,postman,vercel,docker" alt="Tools and platforms" />
 
 </div>
 
@@ -65,7 +65,7 @@ BCA graduate and Full Stack Developer building modern, scalable web applications
 |---|---|---|
 | [Elevate Knowledge](https://github.com/princedev467/ELEVELT_KNOWLWDGE_Frontend) | Learning management system with JWT auth, role-based access, Razorpay payments, quizzes, certificates, and instructor dashboard. [Backend](https://github.com/princedev467/ELEVELT_KNOWLWDGE_Backend) | React, Node.js, Express, MongoDB |
 | [Task Manager](https://github.com/princedev467/Task-Manager) | Task management with auth, CRUD, priorities, analytics dashboard, and dark/light themes | React, Node.js, Express, MongoDB |
-| [E-Commerce](https://github.com/princedev467/E-commerce) | Full-stack e-commerce application | JavaScript |
+| [E-Commerce](https://github.com/princedev467/E-commerce) | Complete full-stack e-commerce application with product catalogue, search & filters, cart, JWT auth, checkout and order management, reviews & ratings, and an admin dashboard | Next.js, TypeScript, Drizzle ORM, PostgreSQL, Tailwind CSS |
 | [Portfolio](https://github.com/princedev467/Protfoliyo) | Personal portfolio — [Live demo](https://protfoliyo-flame.vercel.app/) | React, Tailwind CSS |
 
 ---
@@ -74,14 +74,19 @@ BCA graduate and Full Stack Developer building modern, scalable web applications
 
 **Bachelor of Computer Applications (BCA)** — 2023–2026
 Sutex Bank College of Computer Applications & Science
+**Grade: First Class with Distinction**
 
 ---
 
 ## GitHub Stats
 
 <div align="center">
-  <img height="165" src="https://github-readme-stats-eight-theta.vercel.app/api?username=princedev467&show_icons=true&theme=default&border_radius=8" alt="Prince Movaliya's GitHub stats" />
-  <img height="165" src="https://github-readme-stats-eight-theta.vercel.app/api/top-langs/?username=princedev467&langs_count=6&layout=compact&theme=default&border_radius=8" alt="Top languages" />
+  <img height="165" src="https://github-readme-stats.vercel.app/api?username=princedev467&show_icons=true&theme=tokyonight&hide_border=true" alt="Prince Movaliya's GitHub stats" />
+  <img height="165" src="https://github-readme-stats.vercel.app/api/top-langs/?username=princedev467&langs_count=8&layout=compact&theme=tokyonight&hide_border=true" alt="Top languages" />
+</div>
+
+<div align="center">
+  <img height="165" src="https://streak-stats.demolab.com?user=princedev467&theme=tokyonight&hide_border=true" alt="Prince Movaliya's GitHub contribution streak" />
 </div>
 
 ---
